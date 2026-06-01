@@ -138,3 +138,12 @@ python scripts/make_all_figures.py
 ```
 
 The latest checked PDF is `paper/build/main.pdf`. It is an SCI-style two-column draft with 45 bibliography entries.
+
+## Open Source Maintenance
+
+This repository is maintained as open-source research code for reproducible EV charging optimization experiments. See:
+
+- [Open Source Maintenance](docs/OPEN_SOURCE_MAINTENANCE.md)
+- [Contributing Guide](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [MIT License](LICENSE)
